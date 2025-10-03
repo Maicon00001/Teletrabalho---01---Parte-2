@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz: Resolução nº 850/2021 (Questões 51-100)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .quiz-option:hover {
+            background-color: #f0f4f8;
+        }
+        .correct-answer {
+            background-color: #d1fae5;
+            border-left: 4px solid #10b981;
+        }
+        .wrong-answer {
+            background-color: #fee2e2;
+            border-left: 4px solid #ef4444;
+        }
+        .selected-correct {
+            background-color: #a7f3d0;
+        }
+        .selected-wrong {
+            background-color: #fecaca;
+        }
+        /* Simple animation for justification visibility */
+        .justification {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease-out;
+        }
+        .justification.visible {
+            max-height: 500px; /* Adjust as needed */
+            transition: max-height 0.5s ease-in;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <div class="container mx-auto p-4 sm:p-6 md:p-8">
+        <header class="text-center mb-8">
+            <h1 class="text-3xl sm:text-4xl font-bold text-blue-800">Quiz sobre Teletrabalho - Resolução nº 850/2021</h1>
+            <p class="text-md text-gray-600 mt-2">Questões 51 a 100, baseadas no documento fornecido.</p>
+        </header>
+
+        <main id="quiz-container" class="space-y-6">
+            <!-- As questões do quiz serão inseridas aqui via JS -->
+        </main>
+    </div>
+
+    <script>
+        const quizData = [
+            // Questão 51
+            {
+                question: "51. Um servidor, que não é assistente jurídico ou judiciário lotado em gabinete, tem seu pedido de teletrabalho autorizado pelo gestor. Quanto tempo a unidade tem para informar a Secretaria de Gestão de Pessoas (SGP) sobre essa autorização?",
+                options: [
+                    "A) 5 dias úteis.",
+                    "B) 10 dias úteis.",
+                    "C) 30 dias corridos.",
+                    "D) Não há prazo definido.",
+                    "E) A comunicação é feita apenas no relatório semestral."
+                ],
+                answer: "B",
+                justification: "O § 1º do Art. 10 estabelece que 'a participação do(a) servidor(a) no teletrabalho será informada à Secretaria de Gestão de Pessoas - SGP em ATÉ 10 DIAS ÚTEIS da autorização'. (Referência: Art. 10, § 1º, Página 5)"
+            },
+            // Questão 52
+            {
+                question: "52. Um servidor em teletrabalho, após um ano no regime, é promovido e muda de cargo, passando a atuar em outra unidade. O que acontece com sua autorização de teletrabalho?",
+                options: [
+                    "A) A autorização é automaticamente mantida, independentemente do novo cargo ou unidade.",
+                    "B) Ele será desligado do teletrabalho, devendo adotar todos os procedimentos novamente se quiser continuar no regime em sua nova função.",
+                    "C) A autorização é suspensa por 6 meses, como um novo período de adaptação.",
+                    "D) A autorização é mantida, mas ele deve comunicar a mudança de cargo à SGP.",
+                    "E) Ele será desligado, a menos que o novo gestor comunique à SGP o desejo de mantê-lo em teletrabalho."
+                ],
+                answer: "B",
+                justification: "O Art. 19, inciso VI, prevê o desligamento do teletrabalho 'em caso de alteração de posto de trabalho ou do cargo'. A norma ainda esclarece que o servidor 'devendo adotar todos os procedimentos para o teletrabalho se autorizado pelo(a) Magistrado(a) ou gestor(a)' da nova unidade. Ou seja, a autorização anterior cessa, e um novo processo de solicitação e autorização deve ser iniciado na nova lotação. (Referência: Art. 19, inciso VI, Página 9)"
+            },
+            // Questão 53
+            {
+                question: "53. Um gestor, ao elaborar o plano de trabalho de um servidor, define que o comparecimento presencial à unidade será obrigatório a cada dois meses. Essa definição de periodicidade é válida?",
+                options: [
+                    "A) Não, o comparecimento presencial deve ser no mínimo mensal.",
+                    "B) Sim, a periodicidade de comparecimento é um dos itens a serem definidos no plano de trabalho, a critério do gestor.",
+                    "C) Não, o comparecimento presencial só pode ser exigido em situações excepcionais e com convocação formal.",
+                    "D) Não, a Resolução fixa o comparecimento obrigatório em um dia por semana.",
+                    "E) Sim, mas essa periodicidade precisa ser homologada pela SGP."
+                ],
+                answer: "B",
+                justification: "O Art. 14, inciso II, alínea c, estabelece que o plano de trabalho deverá contemplar 'a periodicidade em que o(a) servidor(a) em regime de teletrabalho deverá comparecer ao local de trabalho'. A Resolução não fixa uma frequência mínima ou máxima, deixando essa definição a cargo do gestor em conjunto com o servidor, formalizada no plano de trabalho, de acordo com as necessidades do serviço. (Referência: Art. 14, inciso II, alínea c, Página 7)"
+            },
+            // Questão 54
+            {
+                question: "54. Uma unidade do TJ-SP adota o teletrabalho para parte de sua equipe. O gestor nota que, com menos pessoas no prédio, o atendimento telefônico e a recepção de documentos urgentes ficaram prejudicados. Qual é a responsabilidade do gestor nessa situação, conforme o Art. 14?",
+                options: [
+                    "A) Solicitar à Presidência a contratação de mais servidores para o trabalho presencial.",
+                    "B) Suspender o teletrabalho de toda a equipe até que o problema seja resolvido.",
+                    "C) Garantir a manutenção de equipe em trabalho presencial, adequando, quando necessário, o percentual de servidores em teletrabalho.",
+                    "D) Implementar um sistema de atendimento virtual para substituir o atendimento presencial.",
+                    "E) O gestor não tem responsabilidade; os servidores em teletrabalho devem se revezar para atender o telefone remotamente."
+                ],
+                answer: "C",
+                justification: "O Art. 14, inciso VI, define como atribuição da chefia 'GARANTIR a manutenção de equipe em trabalho presencial, adequando, quando necessário, o percentual dos(as) servidores(as) em teletrabalho'. É responsabilidade direta do gestor equilibrar os benefícios do teletrabalho com a necessidade de manter os serviços que exigem atuação presencial. (Referência: Art. 14, inciso VI, Página 8)"
+            },
+             // Questão 55
+            {
+                question: "55. Um servidor em teletrabalho, por conveniência, prefere não ser interrompido durante seu horário de produção. Por isso, ele desliga seu telefone e só verifica a caixa de e-mail institucional uma vez por semana. A conduta do servidor viola quais de seus deveres?",
+                options: [
+                    "A) Apenas o dever de cumprir a meta de produtividade.",
+                    "B) Os deveres de manter telefones de contato ativos durante o expediente e de consultar diariamente o correio eletrônico institucional.",
+                    "C) O dever de preservar o sigilo dos dados, pois a falta de comunicação pode gerar vulnerabilidades.",
+                    "D) O dever de participar de reuniões periódicas, que podem ser convocadas por e-mail.",
+                    "E) Nenhum, desde que ele entregue o trabalho dentro do prazo."
+                ],
+                answer: "B",
+                justification: "A conduta do servidor viola diretamente dois deveres explícitos no Art. 12: o inciso III, que exige 'MANTER telefones de contato permanentemente atualizados e ativos nos dias ÚTEIS, durante o horário de expediente forense', e o inciso IV, que obriga a 'CONSULTAR diariamente sua caixa de correio eletrônico institucional'. (Referência: Art. 12, incisos III e IV, Página 6)"
+            },
+            // Questão 56
+            {
+                question: "56. O teletrabalho é facultativo. Um servidor preenche todos os requisitos, mas seu gestor indefere o pedido alegando 'necessidade do serviço' sem maiores detalhes. O indeferimento é válido?",
+                options: [
+                    "A) Não, pois preenchidos os requisitos, a concessão é um direito do servidor.",
+                    "B) Sim, pois o teletrabalho é realizado no interesse e a critério da Administração.",
+                    "C) Não, o gestor é obrigado a fundamentar detalhadamente a necessidade do serviço.",
+                    "D) Sim, mas o servidor pode recorrer diretamente à Presidência, que reverterá a decisão.",
+                    "E) Não, o gestor não pode indeferir, mas pode limitar o teletrabalho a 2 dias por semana."
+                ],
+                answer: "B",
+                justification: "O caput do Art. 10 estabelece que o teletrabalho é 'de CARÁTER FACULTATIVO e realizado no interesse e a critério da Administração'. Isso significa que, mesmo que o servidor preencha todos os requisitos objetivos, a concessão não é automática. (Referência: Art. 10, caput, Página 5)"
+            },
+            // Questão 57
+            {
+                question: "57. A Secretaria de Tecnologia da Informação (STI), em conjunto com outras secretarias, está desenvolvendo uma nova ferramenta para monitorar a produtividade dos servidores. Qual o prazo estabelecido pela Resolução para o desenvolvimento dessa ferramenta?",
+                options: [
+                    "A) 3 meses a partir da publicação da Resolução.",
+                    "B) 6 meses a partir da publicação da Resolução.",
+                    "C) 1 ano a partir da publicação da Resolução.",
+                    "D) Não há prazo definido, o desenvolvimento ocorrerá conforme a disponibilidade técnica.",
+                    "E) O prazo será definido por ato posterior da Presidência."
+                ],
+                answer: "B",
+                justification: "O § 2º do Art. 18 determina que 'DEVERÁ ser desenvolvida pela Secretaria de Tecnologia da Informação - STI, em conjunto com a Secretaria da Primeira Instância - SPI e com a Secretaria de Gestão de Pessoas - SGP, no prazo de 6 MESES, ferramenta para controle e acompanhamento de produtividade'. (Referência: Art. 18, § 2º, Página 8)"
+            },
+            // Questão 58
+            {
+                question: "58. Um servidor em teletrabalho, ao final de seu expediente, às 17h, recebe um e-mail de seu chefe com uma demanda para ser respondida. Ele responde ao e-mail às 19h. O chefe pode exigir que o servidor responda a demandas fora do horário de expediente forense?",
+                options: [
+                    "A) Sim, o servidor em teletrabalho deve estar disponível 24 horas por dia.",
+                    "B) Não, o contato entre servidor e gestor deverá ocorrer em dias úteis, no horário de expediente forense.",
+                    "C) Sim, mas o tempo despendido para responder contará como banco de horas.",
+                    "D) Não, a menos que se trate de uma situação de urgência declarada pela Presidência.",
+                    "E) Sim, pois a meta de produtividade pode exigir trabalho além da jornada regular."
+                ],
+                answer: "B",
+                justification: "O Art. 9º, inciso VII, regulamenta o direito à desconexão, estabelecendo que 'o contato entre servidor(a) e gestor(a) deverá ocorrer em dias ÚTEIS, no horário de expediente forense, respeitada a jornada diária de trabalho de cada categoria'. (Referência: Art. 9º, inciso VII, Página 5)"
+            },
+            // Questão 59
+            {
+                question: "59. Um servidor em teletrabalho, que mora em um local com internet instável, tem sua conexão interrompida por várias horas durante o expediente, o que o impede de trabalhar e de cumprir sua meta diária. Qual dever do servidor foi, ainda que involuntariamente, descumprido?",
+                options: [
+                    "A) Manter seu gestor informado sobre dificuldades que possam prejudicar o andamento das atividades.",
+                    "B) Preservar o sigilo dos dados acessados de forma remota.",
+                    "C) Providenciar e manter, às suas expensas, as estruturas física e tecnológica necessárias.",
+                    "D) Cumprir a meta de produtividade estabelecida.",
+                    "E) Todas as alternativas anteriores, exceto a B."
+                ],
+                answer: "E",
+                justification: "A situação descrita impacta múltiplos deveres. O servidor descumpriu o inciso XII (prover estrutura), consequentemente não cumpriu a meta (inciso I), e tem o dever de comunicar a dificuldade ao gestor (inciso V). A única alternativa não relacionada é a preservação de sigilo. (Referência: Art. 12, incisos I, V e XII, Páginas 6-7)"
+            },
+            // Questão 60
+            {
+                question: "60. A chefia de uma unidade, para promover a integração da equipe, determina que as reuniões mensais com os servidores em teletrabalho sejam realizadas presencialmente. Um servidor alega que isso descaracteriza o teletrabalho. O gestor pode substituir as reuniões virtuais por encontros presenciais?",
+                options: [
+                    "A) Não, as reuniões devem ser sempre virtuais para não gerar custos de deslocamento.",
+                    "B) Sim, o comparecimento presencial pode ser exigido, e a reunião é uma das justificativas para tal convocação.",
+                    "C) Não, a menos que o Tribunal pague o auxílio-transporte para o dia da reunião.",
+                    "D) Sim, mas apenas se a maioria dos servidores em teletrabalho concordar com o formato presencial.",
+                    "E) A Resolução é omissa, cabendo o bom senso do gestor."
+                ],
+                answer: "B",
+                justification: "O Art. 12, II, estabelece o dever do servidor de comparecer quando convocado. A convocação para reuniões presenciais é uma prerrogativa da chefia. (Referência: Art. 12, inciso II e Art. 16, Página 6 e 8)"
+            },
+            // Questão 61
+            {
+                question: "61. Uma juíza titular de uma comarca de entrância final, com cinco varas, opta pelo regime de teletrabalho. Ela pretende comparecer ao fórum apenas duas vezes por semana, às terças e quintas-feiras. O planejamento da magistrada está de acordo com a Resolução?",
+                options: [
+                    "A) Sim, pois a frequência de comparecimento é de livre acordo com a Corregedoria.",
+                    "B) Sim, desde que sua produtividade seja superior à dos colegas.",
+                    "C) Não, pois ela deve comparecer ao fórum pelo menos 3 dias úteis por semana.",
+                    "D) Não, pois magistrados de entrância final não podem aderir ao teletrabalho.",
+                    "E) Não, pois ela deveria comparecer ao fórum pelo menos 4 dias úteis por semana."
+                ],
+                answer: "C",
+                justification: "O caput do Art. 24 determina que os magistrados titulares de comarcas de entrância final, que optarem pelo teletrabalho, 'DEVERÃO comparecer ao fórum PELO MENOS 3 DIAS ÚTEIS POR SEMANA'. (Referência: Art. 24, caput, Página 10)"
+            },
+            // Questão 62
+            {
+                question: "62. Um juiz titular de uma comarca de entrância intermediária, que possui apenas duas varas, adere ao teletrabalho. Ele organiza sua agenda para comparecer presencialmente de segunda a quinta-feira, trabalhando remotamente às sextas. A frequência de comparecimento do magistrado está correta?",
+                options: [
+                    "A) Não, ele deveria comparecer apenas 3 dias por semana.",
+                    "B) Sim, pois ele deve comparecer ao fórum pelo menos 4 dias úteis por semana.",
+                    "C) Não, o comparecimento deve ser de 5 dias por semana para comarcas com menos de 3 varas.",
+                    "D) Sim, pois o mínimo é de 3 dias, e ele está comparecendo 4 dias.",
+                    "E) A regra de comparecimento não se aplica a comarcas de entrância intermediária."
+                ],
+                answer: "B",
+                justification: "O § 1º do Art. 24 estabelece que os magistrados titulares de comarcas de entrância intermediária com 3 ou menos varas 'DEVERÃO comparecer ao fórum PELO MENOS 4 DIAS ÚTEIS POR SEMANA'. (Referência: Art. 24, § 1º, Página 10)"
+            },
+             // Questão 63
+            {
+                question: "63. Um fórum de uma comarca de entrância final possui 10 juízes em exercício. O juiz diretor do fórum elabora a escala de comparecimento presencial para uma determinada semana, na qual, na quarta-feira, apenas 2 juízes estarão presentes fisicamente. A escala elaborada pelo juiz diretor está em conformidade com a Resolução?",
+                options: [
+                    "A) Sim, desde que todos os juízes cumpram seu mínimo individual de comparecimento semanal.",
+                    "B) Sim, pois a presença mínima exigida é de 20% do total de magistrados.",
+                    "C) Não, pois a escala deve garantir, em cada dia útil, a presença de pelo menos 1/3 do número total de magistrados em exercício no fórum.",
+                    "D) Não, a presença mínima diária deve ser de 50% dos magistrados.",
+                    "E) Sim, pois a regra do 1/3 não se aplica a comarcas de entrância final."
+                ],
+                answer: "C",
+                justification: "O § 1º do Art. 25 impõe ao magistrado diretor o dever de zelar para que 'seja garantida, em cada dia útil da escala, a presença de PELO MENOS 1/3 do número total de magistrados(as) em exercício no fórum'. A presença de apenas 2 juízes (20%) é insuficiente. (Referência: Art. 25, § 1º, Página 10)"
+            },
+            // Questão 64
+            {
+                question: "64. Em uma comarca de vara única, o juiz titular adere ao teletrabalho e organiza sua semana para comparecer 4 dias no fórum. O juiz diretor de uma comarca vizinha o adverte, dizendo que ele também precisa garantir a presença mínima de 1/3 de magistrados por dia. A advertência está correta?",
+                options: [
+                    "A) Sim, a regra de 1/3 de presença mínima se aplica a todas as comarcas, sem exceção.",
+                    "B) Não, o piso de 1/3 não se aplica às comarcas de vara única.",
+                    "C) Sim, e como ele é o único juiz, deve comparecer todos os 5 dias da semana.",
+                    "D) Não, pois em comarcas de vara única, o juiz pode trabalhar 100% em teletrabalho.",
+                    "E) Parcialmente, a regra não se aplica, mas ele deveria comparecer apenas 3 dias, e não 4."
+                ],
+                answer: "B",
+                justification: "O § 2º do Art. 25 estabelece uma exceção clara: 'O piso de 1/3 estabelecido no parágrafo anterior NÃO SE APLICA às comarcas de VARA ÚNICA'. A conduta do juiz está correta, e a advertência, incorreta. (Referência: Art. 25, § 2º, Página 10)"
+            },
+            // Questão 65
+            {
+                question: "65. A Corregedoria Geral da Justiça designa uma correição ordinária em uma unidade judicial cujo juiz titular está em regime de teletrabalho e, no dia da correição, estava escalado para trabalhar remotamente. Qual é a obrigação do magistrado e dos servidores nesta situação?",
+                options: [
+                    "A) O magistrado pode participar da correição por videoconferência, mas os servidores devem estar presentes.",
+                    "B) É obrigatório o comparecimento presencial do magistrado e dos servidores respectivos durante os trabalhos de correição.",
+                    "C) A correição deve ser remarcada para um dia em que o magistrado esteja presencialmente no fórum.",
+                    "D) Apenas o diretor do cartório precisa estar presente para receber a equipe da Corregedoria.",
+                    "E) A correição será feita de forma 100% virtual, acessando os dados do sistema."
+                ],
+                answer: "B",
+                justification: "O § 5º do Art. 25 é taxativo: 'Designada, pela Corregedoria Geral de Justiça, correição em unidade judicial, é OBRIGATÓRIO o comparecimento presencial do(a) magistrado(a) e servidores(as) respectivos(as) durante os trabalhos'. (Referência: Art. 25, § 5º, Página 10)"
+            },
+            // Questão 66
+            {
+                question: "66. A produtividade de um magistrado em teletrabalho tem sido consistentemente igual à média de produtividade de seus pares que atuam em varas de semelhante competência. A Corregedoria instaura um procedimento para avaliar a cessação de seu teletrabalho. A produtividade do magistrado é considerada insuficiente segundo a Resolução?",
+                options: [
+                    "A) Sim, pois a produtividade de todos em teletrabalho deve ser superior à média.",
+                    "B) Não, pois a produtividade do magistrado em teletrabalho deve ser igual ou superior à média de seus pares.",
+                    "C) Sim, a produtividade deve ser no mínimo 10% superior à média para justificar o teletrabalho.",
+                    "D) Não, pois a produtividade é apenas um dos critérios, e se os demais estiverem em ordem, ela pode ser relevada.",
+                    "E) A análise de produtividade para magistrados é subjetiva e não se baseia em médias comparativas."
+                ],
+                answer: "B",
+                justification: "O § 2º do Art. 26 estabelece o critério de produtividade para magistrados: 'DEVE ter produtividade IGUAL ou SUPERIOR à média dos(as) magistrados(as) que atuam em Varas de semelhante competência'. Manter uma produtividade 'igual' à média cumpre o requisito. (Referência: Art. 26, § 2º, Página 11)"
+            },
+            // Questão 67
+            {
+                question: "67. Um advogado solicita uma reunião por videoconferência com um juiz que está em seu dia de teletrabalho. O magistrado se recusa, informando que só atende advogados presencialmente. A conduta do magistrado pode levar à cessação de seu regime de teletrabalho?",
+                options: [
+                    "A) Não, a forma de atendimento é uma prerrogativa do magistrado.",
+                    "B) Sim, a recusa a atendimento remoto de advogados é uma das causas exemplificativas para a cessação do teletrabalho.",
+                    "C) Não, desde que ele ofereça uma data para atendimento presencial na mesma semana.",
+                    "D) Sim, mas apenas se a recusa for reiterada por mais de três vezes.",
+                    "E) Não, pois o atendimento a advogados não é considerado um dever funcional do magistrado."
+                ],
+                answer: "B",
+                justification: "O caput do Art. 26 elenca, exemplificativamente, motivos para a cessação do teletrabalho de magistrados, incluindo a 'recusa a atendimento remoto de advogados(as), defensores(as) e promotores(as)'. (Referência: Art. 26, caput e § 1º, Página 11)"
+            },
+            // Questão 68
+            {
+                question: "68. Um magistrado, mesmo nos dias de trabalho presencial, tem o hábito de não verificar seu e-mail funcional. Ele recebe uma comunicação importante da Presidência por e-mail em uma segunda-feira. Quando se presumirá que o magistrado teve ciência dessa comunicação?",
+                options: [
+                    "A) Apenas quando ele responder ao e-mail, confirmando o recebimento.",
+                    "B) No mesmo dia do envio, pois o acesso ao e-mail é obrigatório durante o expediente.",
+                    "C) Presumir-se-á como recebida e lida no primeiro dia útil subsequente ao do envio, ou seja, na terça-feira.",
+                    "D) Após 48 horas do envio, que é o prazo padrão para comunicações eletrônicas.",
+                    "E) A presunção de leitura não se aplica a magistrados, apenas a servidores."
+                ],
+                answer: "C",
+                justification: "O § 1º do Art. 27 estabelece o dever do magistrado de acessar diariamente seu e-mail funcional, 'presumindo-se como recebidas e lidas as mensagens no 1º DIA ÚTIL SUBSEQUENTE ao do envio'. (Referência: Art. 27, § 1º, Página 11)"
+            },
+             // Questão 69
+            {
+                question: "69. O juiz diretor de um fórum submete a escala de comparecimento presencial dos magistrados à Presidência e à Corregedoria. A Presidência, após análise, considera que a escala não atende ao interesse público e decide alterá-la. A Presidência tem competência para modificar a escala proposta?",
+                options: [
+                    "A) Não, a escala é de competência exclusiva do juiz diretor do fórum.",
+                    "B) Sim, a Presidência poderá determinar, a qualquer tempo, ouvida a Corregedoria, a modificação da escala apresentada.",
+                    "C) Não, apenas a Corregedoria Geral da Justiça pode modificar a escala de magistrados.",
+                    "D) Sim, mas apenas se houver concordância de todos os magistrados envolvidos.",
+                    "E) Não, a escala, uma vez submetida, torna-se definitiva para o período a que se refere."
+                ],
+                answer: "B",
+                justification: "O § 3º do Art. 25 confere expressamente essa competência à Presidência: 'A Presidência PODERÁ determinar, a QUALQUER TEMPO, de ofício, ou por provocação, ouvida a Corregedoria Geral da Justiça, a modificação da escala apresentada'. (Referência: Art. 25, § 3º, Página 10)"
+            },
+            // Questão 70
+            {
+                question: "70. Um cidadão deseja saber em quais dias da semana o juiz titular da vara onde tramita seu processo estará presente no fórum. Como ele pode obter essa informação, de acordo com a Resolução?",
+                options: [
+                    "A) A informação é sigilosa e restrita ao público interno do Tribunal.",
+                    "B) Ele deve peticionar nos autos do processo para que o juiz informe seus dias de comparecimento.",
+                    "C) A escala de comparecimento presencial dos magistrados de cada fórum deverá ser disponibilizada no sítio do Tribunal de Justiça para consulta pública.",
+                    "D) Ele deve ligar para o gabinete do juiz e solicitar a informação ao chefe de cartório.",
+                    "E) A informação só é fornecida a advogados com procuração nos autos."
+                ],
+                answer: "C",
+                justification: "O § 4º do Art. 25 determina que 'a escala de comparecimento presencial dos(as) magistrados(as) de cada fórum DEVERÁ ser disponibilizada no sítio do Tribunal de Justiça para consulta pública'. (Referência: Art. 25, § 4º, Página 10)"
+            },
+            // Questão 71
+            {
+                question: "71. Um juiz em teletrabalho, durante seu dia de trabalho remoto, precisa assinar digitalmente uma sentença. Ele utiliza seu notebook pessoal, conectado à rede do TJ-SP. Este procedimento está correto?",
+                options: [
+                    "A) Não, a assinatura digital de atos deve ser feita exclusivamente nos computadores do Tribunal.",
+                    "B) Sim, a assinatura digital, se o magistrado estiver em teletrabalho, deve ser efetuada de seu equipamento pessoal.",
+                    "C) Não, ele deveria delegar a assinatura ao seu assistente, mediante certificação.",
+                    "D) Sim, mas apenas para despachos de mero expediente; sentenças exigem assinatura em equipamento do TJ-SP.",
+                    "E) Não, pois a assinatura remota compromete a segurança jurídica do ato."
+                ],
+                answer: "B",
+                justification: "O § 4º do Art. 24 estabelece que a assinatura digital deve ser efetuada exclusivamente pelo magistrado e, 'se estiver em regime de teletrabalho, de seu equipamento pessoal'. (Referência: Art. 24, § 4º, Página 10)"
+            },
+            // Questão 72
+            {
+                question: "72. Um juiz auxiliar é designado para atuar em uma comarca de entrância intermediária com 4 varas. Qual é o regime de comparecimento presencial mínimo aplicável a este juiz auxiliar?",
+                options: [
+                    "A) Ele não tem obrigação de comparecimento presencial, pois é auxiliar.",
+                    "B) Ele deve comparecer 5 dias por semana, para compensar o teletrabalho do titular.",
+                    "C) Aplica-se a ele o mesmo regime dos juízes titulares da respectiva comarca, ou seja, no mínimo 3 dias por semana.",
+                    "D) Ele deve comparecer no mínimo 4 dias por semana, pois a regra para auxiliares é mais rígida.",
+                    "E) O regime será definido pelo juiz titular a quem ele está auxiliando."
+                ],
+                answer: "C",
+                justification: "O § 2º do Art. 24 é claro: 'APLICA-SE aos(às) juízes(as) de direito auxiliar o mesmo regime dos(as) juízes(as) titulares da respectiva comarca'. (Referência: Art. 24, § 2º, Página 10)"
+            },
+            // Questão 73
+            {
+                question: "73. Um magistrado em teletrabalho, nos dias em que atua remotamente, costuma viajar para uma casa de praia em outro estado. Essa prática é permitida?",
+                options: [
+                    "A) Sim, desde que ele tenha acesso à internet e cumpra sua produtividade.",
+                    "B) Sim, pois o teletrabalho permite trabalhar de qualquer lugar.",
+                    "C) Não, nos dias em que trabalhar remotamente, o magistrado deverá estar na comarca em que autorizado a residir.",
+                    "D) Não, a menos que ele obtenha autorização prévia da Presidência para cada viagem.",
+                    "E) Sim, desde que a viagem não interfira em sua escala de comparecimento presencial."
+                ],
+                answer: "C",
+                justification: "O § 3º do Art. 24 estabelece uma restrição geográfica: 'Nos dias em que trabalhar remotamente, o(a) magistrado(a) DEVERÁ estar na comarca em que autorizado(a) a residir'. (Referência: Art. 24, § 3º, Página 10)"
+            },
+            // Questão 74
+            {
+                question: "74. A Corregedoria Geral da Justiça verifica um aumento significativo no número de processos conclusos há mais de 100 dias na vara de um juiz em teletrabalho. Qual medida a Corregedoria pode tomar?",
+                options: [
+                    "A) Apenas expedir uma recomendação para que o juiz aumente sua produtividade.",
+                    "B) Determinar, a qualquer tempo, a cessação do regime de teletrabalho do magistrado.",
+                    "C) Abrir imediatamente um processo administrativo disciplinar por baixa produtividade.",
+                    "D) Conceder ao magistrado um prazo de 90 dias para regularizar o acervo.",
+                    "E) A Corregedoria não pode intervir, pois a gestão do teletrabalho é da competência da Presidência."
+                ],
+                answer: "B",
+                justification: "O caput do Art. 26 confere à Corregedoria a prerrogativa de 'determinar, a QUALQUER TEMPO, de ofício, ou por provocação, a cessação do regime de teletrabalho', sendo um dos motivos o 'aumento de processos conclusos há MAIS de 100 DIAS'. (Referência: Art. 26, caput, Página 11)"
+            },
+            // Questão 75
+            {
+                question: "75. Um Desembargador precisa contatar urgentemente um juiz de 1ª instância que não atende ao telefone. Qual outra ferramenta de contato o juiz deveria estar monitorando durante o expediente?",
+                options: [
+                    "A) WhatsApp ou outro aplicativo de mensagens instantâneas.",
+                    "B) O sistema de peticionamento eletrônico (e-SAJ).",
+                    "C) O sistema Teams ou outro que o substituir.",
+                    "D) O Diário da Justiça Eletrônico.",
+                    "E) Apenas o e-mail funcional."
+                ],
+                answer: "C",
+                justification: "O caput do Art. 27 estabelece que o magistrado 'DEVERÁ permanecer, durante o expediente forense, em condições de ser prontamente contactado, via sistema Teams ou outro que o substituir'. (Referência: Art. 27, caput, Página 11)"
+            },
+             // Questão 76
+            {
+                question: "76. A Secretaria da Magistratura (SEMA) precisa do contato telefônico atualizado de todos os magistrados para uma emergência. Onde esses contatos devem estar registrados?",
+                options: [
+                    "A) No Diário da Justiça Eletrônico.",
+                    "B) No Portal da Transparência.",
+                    "C) Os magistrados devem manter seus contatos atualizados perante a Secretaria da Magistratura (Portal da Magistratura).",
+                    "D) Apenas com o diretor da unidade em que atuam.",
+                    "E) No sistema de recursos humanos (SGP)."
+                ],
+                answer: "C",
+                justification: "O § 2º do Art. 27 determina que 'todos(as) os(as) magistrados(as) DEVEM manter atualizados, perante a Secretaria da Magistratura (Portal da Magistratura), seus contatos telefônicos'. (Referência: Art. 27, § 2º, Página 11)"
+            },
+            // Questão 77
+            {
+                question: "77. Comparando as regras de produtividade para servidores e magistrados em teletrabalho, qual é a diferença fundamental?",
+                options: [
+                    "A) A produtividade dos servidores é medida mensalmente, e a dos magistrados, semestralmente.",
+                    "B) A produtividade dos servidores deve ser SUPERIOR à presencial, enquanto a dos magistrados deve ser IGUAL ou SUPERIOR à média dos pares.",
+                    "C) A produtividade dos servidores é aferida pelo gestor, e a dos magistrados, exclusivamente pela Corregedoria.",
+                    "D) A produtividade dos servidores não gera horas extras, mas a dos magistrados pode gerar uma gratificação.",
+                    "E) Não há diferença, a regra é a mesma: a produtividade deve ser superior à média."
+                ],
+                answer: "B",
+                justification: "O Art. 18 exige que a produtividade do servidor seja 'SUPERIOR' à da atividade presencial. Já o Art. 26, § 2º, estabelece que a do magistrado deve ser 'IGUAL ou SUPERIOR' à média de seus pares. (Referência: Art. 18, caput, e Art. 26, § 2º, Páginas 8 e 11)"
+            },
+            // Questão 78
+            {
+                question: "78. O teletrabalho para magistrados de 1º Grau é uma adesão automática ou depende de manifestação de vontade?",
+                options: [
+                    "A) É automático para todos os magistrados, que podem optar por não aderir.",
+                    "B) É facultado aos magistrados de 1º Grau, dependendo de sua opção.",
+                    "C) É obrigatório para comarcas de entrância final e facultativo para as demais.",
+                    "D) Depende de indicação da Corregedoria Geral da Justiça.",
+                    "E) É compulsório, como forma de modernização do Judiciário."
+                ],
+                answer: "B",
+                justification: "O Art. 23 inicia o capítulo afirmando: 'É FACULTADO a magistrados(as) de 1º GRAU [...] o regime de teletrabalho'. A natureza do regime é, portanto, opcional. (Referência: Art. 23, Página 10)"
+            },
+            // Questão 79
+            {
+                question: "79. Um juiz de comarca de entrância inicial adere ao teletrabalho. Ele pretende comparecer ao fórum às segundas, quartas e sextas-feiras. Seu plano de comparecimento está adequado?",
+                options: [
+                    "A) Sim, pois o mínimo são 3 dias, e ele está cumprindo.",
+                    "B) Não, pois ele deveria comparecer pelo menos 4 dias úteis por semana.",
+                    "C) Sim, desde que a Corregedoria aprove a escala.",
+                    "D) Não, juízes de entrância inicial devem comparecer 5 dias por semana.",
+                    "E) Sim, pois a escolha dos dias é livre."
+                ],
+                answer: "B",
+                justification: "O § 1º do Art. 24 se aplica aos titulares de comarcas de entrância inicial, exigindo o comparecimento de 'PELO MENOS 4 DIAS ÚTEIS POR SEMANA'. (Referência: Art. 24, § 1º, Página 10)"
+            },
+            // Questão 80
+            {
+                question: "80. Um fórum possui 6 juízes. O juiz diretor organiza a escala de modo que, diariamente, 2 juízes estejam presentes. A escala está correta?",
+                options: [
+                    "A) Não, deveriam estar presentes no mínimo 3 juízes (50%).",
+                    "B) Sim, pois 2 juízes correspondem a 1/3 do total de 6.",
+                    "C) Não, o mínimo diário é de 1 juiz, independentemente do total.",
+                    "D) Sim, desde que todos os juízes concordem com a escala.",
+                    "E) Não, a regra do 1/3 exige a presença de, no mínimo, 3 juízes, pois qualquer fração deve ser considerada."
+                ],
+                answer: "B",
+                justification: "A regra do § 1º do Art. 25 exige a presença de 'PELO MENOS 1/3 do número total de magistrados'. No cenário, 1/3 de 6 é exatamente 2. Portanto, a escala está correta. (Referência: Art. 25, § 1º, Página 10)"
+            },
+             // Questão 81
+            {
+                question: "81. Um servidor do TJ-SP é diagnosticado com esclerose múltipla. Ele solicita a concessão de teletrabalho em regime especial. O teletrabalho concedido a este servidor será computado para o cálculo do limite percentual (50% ou 70%) de sua unidade?",
+                options: [
+                    "A) Não, por ser uma condição especial, ele entra em uma cota separada.",
+                    "B) Sim, o teletrabalho exercido nessas hipóteses será computado para o cálculo dos limites fixados.",
+                    "C) Não, a unidade poderá exceder o limite para acomodar o servidor em condição especial.",
+                    "D) A decisão de computar ou não no limite fica a critério do gestor da unidade.",
+                    "E) Sim, mas ele terá prioridade na contagem, sendo o primeiro a ser incluído no percentual."
+                ],
+                answer: "B",
+                justification: "O § 3º do Art. 28 é explícito: 'O teletrabalho exercido nas hipóteses previstas neste artigo SERÁ COMPUTADO para o cálculo dos limites fixados nos capítulos anteriores desta Resolução'. (Referência: Art. 28, § 3º, Página 13)"
+            },
+            // Questão 82
+            {
+                question: "82. Um magistrado tem um filho diagnosticado com Transtorno do Espectro Autista (TEA). De acordo com o Art. 29, qual das seguintes opções NÃO é uma modalidade de condição especial de trabalho que pode ser concedida?",
+                options: [
+                    "A) Designação provisória para atividade fora da Comarca de lotação.",
+                    "B) Redução da meta de produtividade em 50%, sem prejuízo da remuneração.",
+                    "C) Apoio à unidade judicial por meio de designação de juiz auxiliar ou inclusão em mutirão.",
+                    "D) Concessão de jornada especial, nos termos da lei.",
+                    "E) Incremento quantitativo do quadro de servidores da unidade."
+                ],
+                answer: "B",
+                justification: "O Art. 29 lista as modalidades de condição especial, mas não prevê uma redução fixa da meta de produtividade. Embora haja dispensa do acréscimo de produtividade (Art. 18, § 3º), não há previsão de redução da meta base. (Referência: Art. 29, Página 13)"
+            },
+            // Questão 83
+            {
+                question: "83. Uma servidora solicita condição especial de trabalho para acompanhar o tratamento de saúde de sua mãe idosa, que é sua dependente legal. A condição especial se aplica a este caso?",
+                options: [
+                    "A) Sim, pois se aplica a qualquer dependente legal do servidor.",
+                    "B) Não, a Resolução abrange apenas o próprio servidor/magistrado, filhos ou dependentes legais com deficiência, necessidades especiais ou doença grave. A condição da mãe precisa se enquadrar nessas categorias.",
+                    "C) Sim, desde que a servidora comprove ser a única responsável pelos cuidados.",
+                    "D) Não, a condição especial se aplica apenas a filhos menores de idade.",
+                    "E) Sim, mas apenas na modalidade de jornada especial, não de teletrabalho."
+                ],
+                answer: "B",
+                justification: "O caput do Art. 28 delimita o escopo: 'magistrados(as) e servidores(as) com deficiência, necessidades especiais ou doença grave, bem como por quem tenha filhos(as) ou dependentes legais nas mesmas condições'. A aplicação depende da condição do dependente. (Referência: Art. 28, caput, Página 12)"
+            },
+            // Questão 84
+            {
+                question: "84. Um servidor solicita teletrabalho em condição especial, mas seu laudo médico não informa se na localidade de lotação há tratamento adequado. O requerimento pode ser indeferido por falta desse requisito?",
+                options: [
+                    "A) Não, a existência de tratamento na localidade é irrelevante.",
+                    "B) Sim, o laudo técnico necessariamente deverá informar, entre outros pontos, se na localidade de lotação há tratamento ou estrutura adequados.",
+                    "C) Não, essa informação deve ser pesquisada e fornecida pelo próprio Tribunal.",
+                    "D) Sim, mas o servidor terá 10 dias para complementar a documentação.",
+                    "E) Não, pois a ausência dessa informação cria uma presunção de que não há tratamento adequado."
+                ],
+                answer: "B",
+                justification: "O § 4º do Art. 32, alínea b, exige que o laudo informe 'se, na localidade de lotação [...], há tratamento ou estrutura adequados'. A ausência da informação torna o laudo incompleto. (Referência: Art. 32, § 4º, alínea b, Página 14)"
+            },
+            // Questão 85
+            {
+                question: "85. Um servidor obteve a concessão de teletrabalho em regime especial há dois anos. A administração o notifica para que comprove a manutenção da condição. Qual é a obrigação do servidor?",
+                options: [
+                    "A) A concessão é definitiva e não precisa ser reavaliada.",
+                    "B) Ele deve apresentar, anualmente, laudo médico que ateste a permanência da situação.",
+                    "C) Ele deve se submeter a uma nova perícia pela equipe multidisciplinar do Tribunal a cada 5 anos.",
+                    "D) Ele só precisa apresentar novo laudo se houver uma melhora significativa no quadro de saúde.",
+                    "E) A reavaliação é feita automaticamente pelo sistema, com base nos dados da SGP."
+                ],
+                answer: "B",
+                justification: "O § 5º do Art. 32 estabelece a necessidade de revalidação periódica: 'Para fins da manutenção das condições especiais de trabalho deverá ser apresentado, ANUALMENTE, laudo médico que ateste a permanência da situação'. (Referência: Art. 32, § 5º, Página 14)"
+            },
+            // Questão 86
+            {
+                question: "86. O filho de um servidor, que motivou a concessão de condição especial de trabalho, conclui seu tratamento e recebe alta. Qual é o dever do servidor diante dessa nova situação?",
+                options: [
+                    "A) Manter a condição especial até a próxima reavaliação anual.",
+                    "B) Comunicar à Presidência do Tribunal, no prazo de 5 dias, a alteração no quadro de saúde que implique cessação da necessidade.",
+                    "C) Solicitar a prorrogação da condição especial por mais 6 meses, como período de transição.",
+                    "D) O servidor não tem dever de comunicar; cabe ao Tribunal fiscalizar a manutenção das condições.",
+                    "E) Comunicar a alteração ao seu gestor imediato, que tomará as providências cabíveis."
+                ],
+                answer: "B",
+                justification: "O § 1º do Art. 33 impõe um dever de comunicação ativa ao servidor: 'O(A) magistrado(a) e o(a) servidor(a) deverão comunicar à Presidência [...], no prazo de 5 DIAS, qualquer alteração [...] que implique cessação da necessidade'. (Referência: Art. 33, § 1º, Página 14)"
+            },
+            // Questão 87
+            {
+                question: "87. Um servidor em condição especial de trabalho é preterido em uma promoção. A justificativa informal é que sua condição o impede de assumir maiores responsabilidades. A justificativa é amparada pela Resolução?",
+                options: [
+                    "A) Sim, a condição especial pode ser um fator limitante para a promoção.",
+                    "B) Sim, pois a promoção exige dedicação exclusiva, incompatível com a condição especial.",
+                    "C) Não, a concessão de condição especial não justifica qualquer atitude discriminatória, inclusive no que diz respeito à promoção na carreira.",
+                    "D) A Resolução é omissa, aplicando-se o regulamento geral de promoções.",
+                    "E) Não, mas o servidor deveria ter optado por outra modalidade de condição especial."
+                ],
+                answer: "C",
+                justification: "O Art. 37 é uma cláusula antidiscriminatória explícita: 'A concessão de qualquer das condições especiais de trabalho NÃO JUSTIFICA qualquer atitude discriminatória [...], INCLUSIVE no que diz respeito à [...] promoção na carreira'. (Referência: Art. 37, Página 15)"
+            },
+            // Questão 88
+            {
+                question: "88. Um magistrado em condição especial de trabalho, atuando em teletrabalho integral, alega que está dispensado de participar das escalas de plantão judiciário. A alegação está correta?",
+                options: [
+                    "A) Sim, a condição especial o isenta automaticamente de todas as escalas de substituição e plantão.",
+                    "B) Não, ele participará das substituições e escalas de plantão, na medida do possível.",
+                    "C) Sim, mas ele deve compensar a ausência nos plantões com um aumento de produtividade.",
+                    "D) Não, ele é obrigado a participar dos plantões, que deverão ser cumpridos presencialmente.",
+                    "E) A participação é facultativa, dependendo de sua disponibilidade."
+                ],
+                answer: "B",
+                justification: "O Art. 36 estabelece a regra geral: 'O(A) magistrado(a) ou servidor(a) em condição especial de trabalho PARTICIPARÁ das [...] escalas de plantão, na medida do possível'. A dispensa não é automática. (Referência: Art. 36, Página 14)"
+            },
+            // Questão 89
+            {
+                question: "89. Um servidor solicita condição especial de trabalho para se mudar para uma cidade que possui um centro de excelência no tratamento da doença de seu filho. O TJ-SP constata que há tratamento similar na cidade onde o servidor já reside. Essa constatação implica necessariamente o indeferimento do pedido?",
+                options: [
+                    "A) Sim, a existência de tratamento na localidade de origem impede a concessão.",
+                    "B) Sim, o servidor deve sempre optar pelo tratamento mais próximo.",
+                    "C) Não, a existência de tratamento similar em outras localidades não implica necessariamente o indeferimento do pleito.",
+                    "D) Não, mas o servidor terá que arcar com os custos de deslocamento caso precise comparecer ao fórum.",
+                    "E) Sim, a menos que o tratamento na outra cidade seja comprovadamente superior."
+                ],
+                answer: "C",
+                justification: "O Art. 31 afirma que 'a existência de tratamento ou acompanhamento similar em outras localidades [...] NÃO IMPLICA necessariamente indeferimento do pleito'. (Referência: Art. 31, Página 13)"
+            },
+            // Questão 90
+            {
+                question: "90. Um servidor, ao requerer condição especial de trabalho, não consegue obter previamente um laudo técnico detalhado. Qual procedimento alternativo a Resolução oferece a ele?",
+                options: [
+                    "A) Ele deve ingressar com o pedido sem laudo e aguardar a designação de perícia pelo Tribunal.",
+                    "B) Ele pode solicitar, ao ingressar com o pleito, que a perícia técnica seja realizada por equipe multidisciplinar do Tribunal de Justiça.",
+                    "C) O pedido será indeferido de plano por falta de documento essencial.",
+                    "D) Ele pode apresentar um relatório de um assistente social, que substitui o laudo técnico.",
+                    "E) Ele deve obter o laudo no prazo de 60 dias, sob pena de arquivamento do pedido."
+                ],
+                answer: "B",
+                justification: "O § 3º do Art. 32 oferece a solução: 'Quando não houver possibilidade de instrução do requerimento com laudo técnico prévio, o(a) requerente [...] PODERÁ desde logo solicitar que a perícia técnica seja realizada por equipe multidisciplinar do Tribunal de Justiça'. (Referência: Art. 32, § 3º, Página 14)"
+            },
+            // Questão 91
+            {
+                question: "91. A quem deve ser dirigido o requerimento para concessão de condição especial de trabalho?",
+                options: [
+                    "A) Ao gestor imediato da unidade, que o encaminhará à SGP.",
+                    "B) Diretamente à Secretaria de Gestão de Pessoas - SGP.",
+                    "C) Diretamente à Presidência do Tribunal de Justiça.",
+                    "D) À Corregedoria Geral da Justiça, no caso de magistrados, e à SGP, no caso de servidores.",
+                    "E) Ao Grupo de Acompanhamento do Teletrabalho - GA-Tel."
+                ],
+                answer: "C",
+                justification: "O caput do Art. 32 estabelece que os magistrados e servidores 'PODERÃO requerer diretamente à Presidência do Tribunal de Justiça a concessão de condição especial de trabalho'. (Referência: Art. 32, caput, Página 13)"
+            },
+            // Questão 92
+            {
+                question: "92. Um servidor obtém condição especial de trabalho, que é deferida sem necessidade de compensação laboral posterior e sem prejuízo da remuneração. Essa forma de concessão está correta?",
+                options: [
+                    "A) Não, toda condição especial exige compensação das horas não trabalhadas.",
+                    "B) Sim, a condição especial pode ser requerida independentemente de compensação laboral posterior e sem prejuízo da remuneração.",
+                    "C) Parcialmente, não há necessidade de compensação, mas há um desconto proporcional na remuneração.",
+                    "D) Não, a ausência de compensação só é permitida para magistrados.",
+                    "E) Sim, mas apenas para a modalidade de teletrabalho; outras modalidades exigem compensação."
+                ],
+                answer: "B",
+                justification: "O caput do Art. 32 garante que a concessão da condição especial pode ser feita 'INDEPENDENTEMENTE de compensação laboral posterior E SEM PREJUÍZO da remuneração'. (Referência: Art. 32, caput, Página 13)"
+            },
+            // Questão 93
+            {
+                question: "93. Uma servidora com doença grave, em teletrabalho especial, tem sua unidade de lotação com um cargo vago. A administração inicia o processo para preencher essa vaga. A servidora argumenta que a vaga não pode ser preenchida. O argumento procede?",
+                options: [
+                    "A) Sim, a vaga ficará congelada enquanto durar a condição especial da servidora.",
+                    "B) Não, a condição especial de trabalho deferida não será levada em consideração como motivo a impedir o regular preenchimento dos cargos vagos.",
+                    "C) A decisão de preencher ou não a vaga caberá à Presidência, ouvidos a servidora e o gestor.",
+                    "D) Sim, a menos que a unidade receba o apoio de um servidor adicional, conforme o Art. 29.",
+                    "E) Não, mas o novo servidor nomeado para a vaga também poderá solicitar condição especial de trabalho."
+                ],
+                answer: "B",
+                justification: "O § 6º do Art. 32 é claro: 'a condição especial de trabalho deferida [...] NÃO SERÁ levada em consideração como motivo a impedir o regular preenchimento dos cargos vagos da unidade'. (Referência: Art. 32, § 6º, Página 14)"
+            },
+            // Questão 94
+            {
+                question: "94. O TJ-SP, buscando promover uma cultura de inclusão, decide oferecer cursos sobre os direitos das pessoas com deficiência. Quais órgãos são mencionados na Resolução como responsáveis por promover cursos voltados a esse tema?",
+                options: [
+                    "A) A Secretaria de Gestão de Pessoas (SGP) e a Secretaria de Tecnologia da Informação (STI).",
+                    "B) A Presidência e a Corregedoria Geral da Justiça.",
+                    "C) A Escola Paulista da Magistratura e a Escola Judicial dos Servidores do Tribunal de Justiça de São Paulo.",
+                    "D) O Grupo de Acompanhamento do Teletrabalho (GA-Tel).",
+                    "E) Todas as Secretarias do Tribunal, em conjunto."
+                ],
+                answer: "C",
+                justification: "O Art. 35 atribui essa responsabilidade específica às escolas do Tribunal: 'A Escola Paulista da Magistratura e a Escola Judicial dos Servidores [...] deverão promover cursos voltados ao conhecimento e à reflexão de questões relativas às pessoas com deficiência'. (Referência: Art. 35, Página 14)"
+            },
+            // Questão 95
+            {
+                question: "95. Após a cessação de sua condição especial de trabalho, um servidor que estava trabalhando em uma comarca diferente de sua lotação original precisa retornar. Ele tem direito a algum período de transição para o deslocamento?",
+                options: [
+                    "A) Não, o retorno deve ser imediato, no dia útil seguinte à cessação.",
+                    "B) Sim, aplica-se o período de trânsito definido em lei, conforme definido pela Presidência.",
+                    "C) Sim, ele tem um prazo fixo de 30 dias para o retorno.",
+                    "D) Não, pois o deslocamento original foi de seu interesse.",
+                    "E) Sim, um prazo de 5 dias úteis, o mesmo aplicado ao desligamento do teletrabalho comum."
+                ],
+                answer: "B",
+                justification: "O § 2º do Art. 33 prevê que, 'cessada a condição especial de trabalho, aplica-se o período de trânsito definido em lei em caso de necessidade de deslocamento [...], conforme definido pela Presidência'. (Referência: Art. 33, § 2º, Página 14)"
+            },
+            // Questão 96
+            {
+                question: "96. Um estagiário de Direito que atua em uma unidade do TJ-SP solicita ao gestor a possibilidade de realizar suas atividades em teletrabalho. O gestor pode autorizar o teletrabalho para o estagiário?",
+                options: [
+                    "A) Não, a Resolução de teletrabalho se aplica exclusivamente a servidores e magistrados.",
+                    "B) Sim, estagiários poderão atuar em teletrabalho, considerando o interesse do serviço e sob o controle do gestor.",
+                    "C) Não, a menos que haja uma autorização especial da Presidência para todo o corpo de estagiários.",
+                    "D) Sim, mas o estagiário terá que cumprir os mesmos requisitos de produtividade de um servidor.",
+                    "E) Não, pois o estágio exige a vivência no ambiente forense."
+                ],
+                answer: "B",
+                justification: "O Art. 40 estende a possibilidade de teletrabalho a outros colaboradores: 'Os(As) estagiários(as) em geral, funcionários(as) cedidos(as) pelas municipalidades e voluntários(as), PODERÃO atuar em teletrabalho'. (Referência: Art. 40, Página 15)"
+            },
+            // Questão 97
+            {
+                question: "97. Um gestor autoriza que uma funcionária cedida pela prefeitura e um voluntário atuem em regime de teletrabalho. Ele precisa formalizar essa autorização junto à Secretaria de Gestão de Pessoas (SGP)?",
+                options: [
+                    "A) Sim, a comunicação é obrigatória para qualquer pessoa que atue em teletrabalho nas dependências do TJ-SP.",
+                    "B) Sim, e deve ser feita no prazo de 10 dias úteis, como para os servidores.",
+                    "C) Não, a comunicação à SGP é dispensada para estagiários, funcionários cedidos e voluntários.",
+                    "D) A comunicação é feita à prefeitura de origem, no caso do funcionário cedido, e não à SGP.",
+                    "E) Apenas no caso do voluntário a comunicação é dispensada; para o cedido, é obrigatória."
+                ],
+                answer: "C",
+                justification: "O final do Art. 40 estabelece claramente a exceção ao procedimento padrão: '...DISPENSADA a comunicação à Secretaria de Gestão de Pessoas - SGP'. (Referência: Art. 40, Página 15)"
+            },
+            // Questão 98
+            {
+                question: "98. Um grupo de servidores que já estava em teletrabalho sob uma norma anterior à Resolução nº 850/2021 questiona se suas antigas condições de trabalho serão mantidas. Qual o impacto da nova Resolução sobre as normas anteriores?",
+                options: [
+                    "A) As normas antigas continuam válidas para quem já estava em teletrabalho.",
+                    "B) A nova Resolução revoga expressamente as disposições em contrário, em especial o Provimento CSM nº 2.564/2020.",
+                    "C) As normas se complementam, aplicando-se a mais benéfica ao servidor.",
+                    "D) As normas antigas são suspensas por um ano para adaptação.",
+                    "E) Apenas o capítulo sobre magistrados da norma antiga é revogado."
+                ],
+                answer: "B",
+                justification: "O Art. 38 determina que 'ficam revogadas as disposições em contrário, em especial o Provimento CSM nº 2.564/2020', unificando a regulamentação do teletrabalho sob a nova Resolução. (Referência: Art. 38)"
+            },
+            // Questão 99
+            {
+                question: "99. A Resolução nº 850/2021 foi publicada no Diário da Justiça Eletrônico em 15 de dezembro de 2021. A partir de qual data suas regras passaram a ter validade?",
+                options: [
+                    "A) A partir de 1º de janeiro de 2022.",
+                    "B) 30 dias após a sua publicação.",
+                    "C) Na data de sua publicação.",
+                    "D) A partir da aprovação pelo Órgão Especial.",
+                    "E) Apenas após a capacitação de todos os gestores pela SGP."
+                ],
+                answer: "C",
+                justification: "O Art. 39 é claro ao estipular que 'esta Resolução entra em vigor na data de sua publicação', não havendo período de vacatio legis. (Referência: Art. 39)"
+            },
+            // Questão 100
+            {
+                question: "100. Um servidor em teletrabalho utiliza seu veículo particular uma vez por mês para levar documentos físicos à sua unidade, a pedido do gestor. Ele solicita o reembolso do combustível. O pedido é procedente?",
+                options: [
+                    "A) Sim, pois o deslocamento foi a serviço e a pedido do gestor.",
+                    "B) Não, pois o teletrabalho não pode implicar despesa ao Tribunal, e o comparecimento periódico é uma condição do regime.",
+                    "C) Sim, mas apenas se o deslocamento for para uma comarca diferente da sua lotação.",
+                    "D) Não, mas ele pode utilizar o valor correspondente do seu auxílio-alimentação para cobrir o custo.",
+                    "E) A decisão é do gestor, que pode autorizar o reembolso com verba da unidade."
+                ],
+                answer: "B",
+                justification: "O Art. 4º veda qualquer despesa ao TJ-SP. Além disso, o Art. 12, II, estabelece como dever do servidor comparecer quando solicitado. Esse comparecimento é parte das obrigações do regime e os custos não são reembolsáveis, alinhando-se à supressão do auxílio-transporte (Art. 3º)."
+            }
+        ];
+
+        const quizContainer = document.getElementById('quiz-container');
+
+        function buildQuiz() {
+            quizData.forEach((item, index) => {
+                const questionElement = document.createElement('div');
+                questionElement.className = 'bg-white p-6 rounded-lg shadow-md border border-gray-200';
+                questionElement.id = `question-${index}`;
+
+                const questionText = document.createElement('p');
+                questionText.className = 'font-semibold text-lg mb-4';
+                questionText.textContent = item.question;
+                questionElement.appendChild(questionText);
+
+                const optionsContainer = document.createElement('div');
+                optionsContainer.className = 'space-y-3';
+                optionsContainer.id = `options-${index}`;
+
+                item.options.forEach(optionText => {
+                    const label = document.createElement('label');
+                    label.className = 'block p-3 rounded-md border border-gray-300 cursor-pointer quiz-option transition-colors duration-200';
+                    
+                    const radio = document.createElement('input');
+                    radio.type = 'radio';
+                    radio.name = `question${index}`;
+                    radio.value = optionText.charAt(0);
+                    radio.className = 'mr-3';
+
+                    label.appendChild(radio);
+                    label.append(optionText);
+                    optionsContainer.appendChild(label);
+                });
+
+                questionElement.appendChild(optionsContainer);
+
+                const button = document.createElement('button');
+                button.textContent = 'Verificar Resposta';
+                button.className = 'mt-4 px-4 py-2 bg-blue-600 text-white rounded-md hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50';
+                button.addEventListener('click', () => checkAnswer(index, item.answer));
+                questionElement.appendChild(button);
+
+                const justificationElement = document.createElement('div');
+                justificationElement.id = `justification-${index}`;
+                justificationElement.className = 'justification mt-4 p-4 rounded-md text-sm';
+                
+                const justificationText = document.createElement('p');
+                justificationText.innerHTML = `<strong class="font-bold">Justificativa:</strong> ${item.justification}`;
+                justificationElement.appendChild(justificationText);
+                
+                questionElement.appendChild(justificationElement);
+
+                quizContainer.appendChild(questionElement);
+            });
+        }
+
+        function checkAnswer(index, correctAnswer) {
+            const optionsContainer = document.getElementById(`options-${index}`);
+            const radios = optionsContainer.querySelectorAll('input[type="radio"]');
+            const justificationElement = document.getElementById(`justification-${index}`);
+            let selectedValue = null;
+
+            radios.forEach(radio => {
+                if (radio.checked) {
+                    selectedValue = radio.value;
+                }
+                radio.disabled = true; // Disable options after checking
+            });
+
+            if (!selectedValue) {
+                alert('Por favor, selecione uma alternativa.');
+                radios.forEach(radio => radio.disabled = false); // Re-enable if nothing selected
+                return;
+            }
+
+            const labels = optionsContainer.getElementsByTagName('label');
+            for (let label of labels) {
+                const radioValue = label.querySelector('input').value;
+                
+                // Reset classes
+                label.classList.remove('selected-correct', 'selected-wrong', 'correct-answer');
+
+                if (radioValue === correctAnswer) {
+                    label.classList.add('correct-answer');
+                }
+            }
+
+            const selectedRadio = optionsContainer.querySelector(`input[value="${selectedValue}"]`);
+            const selectedLabel = selectedRadio.parentElement;
+
+            if (selectedValue === correctAnswer) {
+                selectedLabel.classList.add('selected-correct');
+                justificationElement.classList.add('correct-answer');
+            } else {
+                selectedLabel.classList.add('selected-wrong');
+                justificationElement.classList.add('wrong-answer');
+            }
+            
+            justificationElement.classList.add('visible');
+        }
+
+        buildQuiz();
+    </script>
+</body>
+</html>
